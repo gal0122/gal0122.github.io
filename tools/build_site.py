@@ -333,6 +333,54 @@ _HIDDEN = {f"column-{p['slug']}.html" for p in ALL_POSTS if p['date'] > LASTMOD}
 for _p in POSTS:   # never link a column that is not live yet; the link appears on the build after it goes live
     _p['related'] = [(h, l) for h, l in _p['related'] if h.split('#')[0] not in _HIDDEN]
 POST_META = {p['file']: p for p in POSTS}
+
+
+# Bing 웹마스터 도구(2026-12-11): 설명문이 짧은 페이지 36곳 지적(권장 150~160자).
+# 120자 미만인 설명문에는 페이지 성격에 맞는 사실 문장(진료일·보험·개인차)을 덧붙여 160자 안으로 맞춘다.
+# 앞부분은 그대로 두므로 검색 결과에서 잘려 보여도 핵심 내용은 남는다.
+DESC_MIN, DESC_MAX = 120, 160
+_HOURS = '평일은 저녁 6시 30분까지, 토·일요일에도 오후 2시까지 진료합니다.'
+DESC_TAIL = {
+    'skin': ['피부미용 시술은 화~일요일에 받으실 수 있고 토·일요일에도 오후 2시까지 진료합니다. 결과와 회복에는 개인차가 있습니다.',
+             '피부미용 시술은 화~일요일에 받으실 수 있고, 결과와 회복에는 개인차가 있습니다.',
+             '피부미용 시술은 화~일요일에 받으실 수 있습니다.'],
+    'traffic': ['교통사고는 자동차보험으로 진료하며, ' + _HOURS, '교통사고는 자동차보험으로 진료합니다.'],
+    'pain': ['침·뜸·부항·추나는 근골격계 질환에 건강보험이 적용되며, ' + _HOURS, '침·뜸·부항·추나는 근골격계 질환에 건강보험이 적용됩니다.'],
+    'internal': ['침과 뜸은 건강보험이 적용됩니다. 경산시 하양읍 동서2길 43, 3층, ' + _HOURS, '침과 뜸은 건강보험이 적용되며, ' + _HOURS,
+                 _HOURS, '토·일요일에도 오후 2시까지 진료합니다.'],
+    'other': ['경산시 하양읍 동서2길 43, 3층. ' + _HOURS, _HOURS, '토·일요일에도 오후 2시까지 진료합니다.'],
+}
+DESC_FIXED = {
+    'privacy.html': '갈창림 한의원 홈페이지 개인정보처리방침입니다. 처리하는 개인정보의 항목과 목적, 보유 기간과 파기, 제3자 제공과 위탁, '
+                    '정보주체의 권리와 행사 방법, 보호책임자와 문의처, CCTV 운영을 안내합니다.',
+    'terms.html': '갈창림 한의원 홈페이지 이용약관입니다. 홈페이지 이용 조건과 이용자·한의원의 권리와 의무를 안내합니다. '
+                  '진료 예약과 상담은 네이버 예약, 네이버 톡톡, 전화 053-851-0122로 하실 수 있습니다.',
+}
+_SKIN = ('skin', 'mole', 'acne', 'pore', 'pigment', 'peeling', 'booster', 'thread-lifting', 'design-lifting', 'linearfirm',
+         'volnewmer', 'qmaster-plus', 'upulse', 'accento-n', 'sylfirm-x', 'janus-pro', 'hair-removal', 'lifting', 'price')
+
+def desc_kind(out):
+    if out in POST_META:
+        return {'skin': 'skin', 'traffic': 'traffic', 'pain': 'pain', 'internal': 'internal'}.get(POST_META[out]['cat_key'], 'other')
+    name = out[:-5]
+    if name.startswith('column-'):
+        k = name[7:]
+        return {'skin': 'skin', 'traffic': 'traffic', 'pain': 'pain', 'internal': 'internal'}.get(k, 'other')
+    if name.startswith('traffic'): return 'traffic'
+    if name.startswith('pain-'): return 'pain'
+    if name.startswith('internal-') or name == 'women': return 'internal'   # 다이어트·성장은 한약 위주라 보험 문장 없이
+    if name.startswith(_SKIN): return 'skin'
+    return 'other'
+
+def pad_desc(out, desc):
+    if out in DESC_FIXED:
+        return DESC_FIXED[out]
+    if len(desc) >= DESC_MIN:
+        return desc
+    for tail in DESC_TAIL[desc_kind(out)]:
+        if len(desc) + 1 + len(tail) <= DESC_MAX:
+            return desc + ' ' + tail
+    return desc
 CATS = columns.used_categories(POSTS)                 # categories with at least one post
 COL_LISTS = {columns.cat_file(k): ([p for p in POSTS if p['cat_key'] == k] if k != 'all' else POSTS)
              for k in ['all'] + [k for k, _ in CATS]}  # list pages -> the posts they show
@@ -1082,6 +1130,7 @@ def build_page(f, out=None, transform=None, seo=None):
     raw = re.sub(r'^\d+\s*', '', canvas['boards'][f]['title'])
     page = raw.split(' · ')[-1]
     title, desc = seo or SEO.get(out, (f'{page} | 갈창림 한의원', f'{raw} — 경산 하양 갈창림 한의원'))
+    desc = pad_desc(out, desc)
     url = SITE + '/' + ('' if out == 'index.html' else out)
     extra_head = ''
     if is_home:
