@@ -148,11 +148,11 @@
   "d": "2026-12-10"
  },
  "column-diet.html": {
-  "h": "fb43674271a68b14",
-  "d": "2026-12-17"
+  "h": "6bb52e6489910e79",
+  "d": "2026-12-18"
  },
  "column-dizziness.html": {
-  "h": "39210cd320bdbcdc",
+  "h": "7b0ca531f30d3337",
   "d": "2026-12-16"
  },
  "column-dry-skin-winter.html": {
@@ -184,7 +184,7 @@
   "d": "2026-11-27"
  },
  "column-facial-palsy.html": {
-  "h": "a4a05e6d9f038814",
+  "h": "24ba1370271aa85d",
   "d": "2026-12-08"
  },
  "column-facial-redness-telangiectasia.html": {
@@ -216,7 +216,7 @@
   "d": "2026-12-09"
  },
  "column-headache.html": {
-  "h": "081a4dc6822058a2",
+  "h": "d5677b1c18e4106a",
   "d": "2026-12-08"
  },
  "column-hwabyung.html": {
@@ -244,8 +244,8 @@
   "d": "2026-10-27"
  },
  "column-internal.html": {
-  "h": "f13657d30154be39",
-  "d": "2026-12-17"
+  "h": "adeb042fa737e234",
+  "d": "2026-12-18"
  },
  "column-irregular-periods.html": {
   "h": "95fc1a5066ec165b",
@@ -276,8 +276,8 @@
   "d": "2026-12-12"
  },
  "column-kids-women.html": {
-  "h": "5570b675d5ddd7d6",
-  "d": "2026-12-17"
+  "h": "d2b3867bc3d8526e",
+  "d": "2026-12-18"
  },
  "column-knee-pain.html": {
   "h": "eef2b66d20c73649",
@@ -324,7 +324,7 @@
   "d": "2026-10-20"
  },
  "column-lumbar-disc.html": {
-  "h": "99d31354d81e71cc",
+  "h": "ab365f1d425c948f",
   "d": "2026-12-07"
  },
  "column-melasma.html": {
@@ -364,12 +364,12 @@
   "d": "2026-12-06"
  },
  "column-numbness.html": {
-  "h": "e9680ef470074361",
+  "h": "0e4248fa255795a1",
   "d": "2026-12-07"
  },
  "column-pain.html": {
-  "h": "177c209f9d99f36b",
-  "d": "2026-12-17"
+  "h": "626dcd1f5ff9734e",
+  "d": "2026-12-18"
  },
  "column-pdrn-booster-sessions.html": {
   "h": "bd91c07a827290ad",
@@ -382,6 +382,10 @@
  "column-philtrum-hair-removal.html": {
   "h": "07fc7373b14091b0",
   "d": "2026-11-29"
+ },
+ "column-piriformis-syndrome.html": {
+  "h": "a8f47f72b45b2d30",
+  "d": "2026-12-18"
  },
  "column-plantar-fasciitis.html": {
   "h": "d533118753ca4d4e",
@@ -440,8 +444,8 @@
   "d": "2026-11-30"
  },
  "column-skin.html": {
-  "h": "c3be64d815aa3e14",
-  "d": "2026-12-17"
+  "h": "55bd2181e6bf1100",
+  "d": "2026-12-18"
  },
  "column-small-acne-scars-shockwave.html": {
   "h": "229708461507cbbd",
@@ -474,6 +478,10 @@
  "column-thread-lifting-duration.html": {
   "h": "c75a1c94ad851925",
   "d": "2026-11-28"
+ },
+ "column-tinnitus.html": {
+  "h": "b9a26901a28293fc",
+  "d": "2026-12-18"
  },
  "column-tmj.html": {
   "h": "f1c579b13131259e",
@@ -516,8 +524,8 @@
   "d": "2026-12-14"
  },
  "column-traffic.html": {
-  "h": "afa597412f8a1434",
-  "d": "2026-12-17"
+  "h": "0be517042b3fa060",
+  "d": "2026-12-18"
  },
  "column-trigger-finger.html": {
   "h": "4aa3856aa4284eec",
@@ -532,7 +540,7 @@
   "d": "2026-11-15"
  },
  "column-upper-back-pain.html": {
-  "h": "128fa9232abb1757",
+  "h": "863383621eb7172d",
   "d": "2026-12-12"
  },
  "column-urticaria.html": {
@@ -548,8 +556,8 @@
   "d": "2026-11-24"
  },
  "column.html": {
-  "h": "c1ad7f950991b522",
-  "d": "2026-12-17"
+  "h": "1675378d9eec13ca",
+  "d": "2026-12-18"
  },
  "design-lifting.html": {
   "h": "b09246fb4fcd7cf3",
@@ -580,16 +588,16 @@
   "d": "2026-11-19"
  },
  "index.html": {
-  "h": "9c4be9a54257a480",
-  "d": "2026-12-17"
+  "h": "7e08a0604e166f16",
+  "d": "2026-12-18"
  },
  "internal-digestive.html": {
   "h": "2f424bfce7e7ce90",
   "d": "2026-11-14"
  },
  "internal-neuro.html": {
-  "h": "d264cff979e14ab2",
-  "d": "2026-12-16"
+  "h": "da28373120c17857",
+  "d": "2026-12-18"
  },
  "internal-rhinitis.html": {
   "h": "86b0755adc40ba43",
@@ -616,8 +624,8 @@
   "d": "2026-12-16"
  },
  "pain-spine.html": {
-  "h": "2693da47e03bd0eb",
-  "d": "2026-12-12"
+  "h": "5015764c6b5a116b",
+  "d": "2026-12-18"
  },
  "peeling.html": {
   "h": "0a9bb927c38eb910",
