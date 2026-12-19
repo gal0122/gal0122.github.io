@@ -148,15 +148,15 @@
   "d": "2026-12-10"
  },
  "column-diet.html": {
-  "h": "6bb52e6489910e79",
-  "d": "2026-12-18"
+  "h": "02fbb58a2b5262ce",
+  "d": "2026-12-19"
  },
  "column-dizziness.html": {
   "h": "7b0ca531f30d3337",
   "d": "2026-12-16"
  },
  "column-dry-skin-winter.html": {
-  "h": "eb9e7dbf194d3f92",
+  "h": "929d97b67375f93a",
   "d": "2026-12-11"
  },
  "column-dysmenorrhea.html": {
@@ -244,8 +244,8 @@
   "d": "2026-10-27"
  },
  "column-internal.html": {
-  "h": "adeb042fa737e234",
-  "d": "2026-12-18"
+  "h": "f23e55d50e2337e2",
+  "d": "2026-12-19"
  },
  "column-irregular-periods.html": {
   "h": "95fc1a5066ec165b",
@@ -276,8 +276,8 @@
   "d": "2026-12-12"
  },
  "column-kids-women.html": {
-  "h": "d2b3867bc3d8526e",
-  "d": "2026-12-18"
+  "h": "27564c23421efbfa",
+  "d": "2026-12-19"
  },
  "column-knee-pain.html": {
   "h": "eef2b66d20c73649",
@@ -368,8 +368,8 @@
   "d": "2026-12-07"
  },
  "column-pain.html": {
-  "h": "626dcd1f5ff9734e",
-  "d": "2026-12-18"
+  "h": "1d288a02b0380fbc",
+  "d": "2026-12-19"
  },
  "column-pdrn-booster-sessions.html": {
   "h": "bd91c07a827290ad",
@@ -419,6 +419,10 @@
   "h": "cc0a47a6a9a255d8",
   "d": "2026-12-02"
  },
+ "column-seborrheic-dermatitis.html": {
+  "h": "868729c967791fb5",
+  "d": "2026-12-19"
+ },
  "column-seborrheic-keratosis.html": {
   "h": "d237ecdf473d698c",
   "d": "2026-11-27"
@@ -428,7 +432,7 @@
   "d": "2026-12-06"
  },
  "column-skin-analysis-janus.html": {
-  "h": "e9f5322563ea73a8",
+  "h": "2b8de274e0261f7e",
   "d": "2026-12-03"
  },
  "column-skin-booster-price.html": {
@@ -444,8 +448,8 @@
   "d": "2026-11-30"
  },
  "column-skin.html": {
-  "h": "55bd2181e6bf1100",
-  "d": "2026-12-18"
+  "h": "2e675ed0aec5a7b4",
+  "d": "2026-12-19"
  },
  "column-small-acne-scars-shockwave.html": {
   "h": "229708461507cbbd",
@@ -515,17 +519,21 @@
   "h": "20e7803cbbade3e9",
   "d": "2026-12-04"
  },
+ "column-traffic-jaw-pain.html": {
+  "h": "475fa9f0c356b75d",
+  "d": "2026-12-19"
+ },
  "column-traffic-ortho-and-km.html": {
   "h": "e5272c40cdc48a2e",
   "d": "2026-12-04"
  },
  "column-traffic-seatbelt-chest-pain.html": {
-  "h": "e7881196c5a379eb",
+  "h": "6f06056b8dcbaabe",
   "d": "2026-12-14"
  },
  "column-traffic.html": {
-  "h": "0be517042b3fa060",
-  "d": "2026-12-18"
+  "h": "49fe988f3ed58e69",
+  "d": "2026-12-19"
  },
  "column-trigger-finger.html": {
   "h": "4aa3856aa4284eec",
@@ -544,7 +552,7 @@
   "d": "2026-12-12"
  },
  "column-urticaria.html": {
-  "h": "a6e523322112a020",
+  "h": "58107e1f5960a9e5",
   "d": "2026-12-13"
  },
  "column-winter-laser.html": {
@@ -556,8 +564,8 @@
   "d": "2026-11-24"
  },
  "column.html": {
-  "h": "1675378d9eec13ca",
-  "d": "2026-12-18"
+  "h": "6dbb101d63b0944a",
+  "d": "2026-12-19"
  },
  "design-lifting.html": {
   "h": "b09246fb4fcd7cf3",
@@ -588,8 +596,8 @@
   "d": "2026-11-19"
  },
  "index.html": {
-  "h": "7e08a0604e166f16",
-  "d": "2026-12-18"
+  "h": "18de2992ef2e519b",
+  "d": "2026-12-19"
  },
  "internal-digestive.html": {
   "h": "2f424bfce7e7ce90",
@@ -680,8 +688,8 @@
   "d": "2026-11-06"
  },
  "traffic-treat.html": {
-  "h": "cc9327035f864343",
-  "d": "2026-12-14"
+  "h": "524935ed1885273e",
+  "d": "2026-12-19"
  },
  "traffic.html": {
   "h": "e643ef620114e53e",
