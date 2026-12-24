@@ -128,7 +128,7 @@ LD_DIRECTOR = {'@type': 'Person', '@id': DIRECTOR_ID, 'name': '갈창림', 'jobT
                'memberOf': [{'@type': 'OrganizationRole', 'roleName': '정회원·교육위원', 'memberOf': {'@type': 'Organization', 'name': '대한통합레이저의학회'}},
                             {'@type': 'OrganizationRole', 'roleName': '대외협력이사', 'memberOf': {'@type': 'Organization', 'name': '대한의료마취학회'}},
                             {'@type': 'OrganizationRole', 'roleName': '정회원', 'memberOf': {'@type': 'Organization', 'name': '국제레이저미용피부과학회'}}],
-               'hasCredential': {'@type': 'EducationalOccupationalCredential', 'name': '미국 APCA 주관 근골격계 초음파 시험(MSK) 합격', 'credentialCategory': 'certification'},   # RMSK 취득 표기는 민원으로 바꿈, 분류는 유지 (2026-12-22)   # '인정의' 표기는 원장님 요청으로 뺌 (2026-11-16, 의료광고 표현 문제)
+               'hasCredential': {'@type': 'EducationalOccupationalCredential', 'name': 'RMSK(Registered in Musculoskeletal sonography, 미국 근골격계 초음파자격증) 자격 취득', 'credentialCategory': 'certification'},   # 한의사협회 의료광고심의 안내 문구대로 (2026-12-24)   # '인정의' 표기는 원장님 요청으로 뺌 (2026-11-16, 의료광고 표현 문제)
                'knowsAbout': ['한의학', '레이저 피부미용', '레이저제모', '리프팅', '스킨부스터', '색소 치료', '여드름 치료',
                               '교통사고 후유증', '척추·관절 통증', '추나요법', '근골격 초음파', '한방 다이어트', '소아 성장'],
                'sameAs': ['https://blog.naver.com/gal0122']}   # 원장이 직접 쓰는 블로그 (원장님 확인 2026-11-04)
