@@ -15,6 +15,10 @@ LAT, LNG = 35.9174389, 128.8238134   # from Google plus code 8Q7CWR8F+XGGCJVH, c
 DOMAIN = 'galclinic.co.kr'            # custom domain (가비아) → GitHub Pages; old gal0122.github.io redirects here
 SITE = 'https://' + DOMAIN
 LASTMOD = os.environ.get('GAL_TODAY') or datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d')   # today in Korea
+sys.path.insert(0, S)
+import apply_pending
+_PENDING = apply_pending.apply(S, LASTMOD)   # 날짜가 된 예약 변경(galch/pending/YYYY-MM-DD/) 먼저 적용
+if _PENDING: print('예약 변경 적용:', ', '.join(_PENDING))
 REVIEWED = '2026-10-08'   # 시술 페이지 '최종 검토' 날짜 (작성·검토 표시와 같이 바꿀 것)
 GA_ID = 'G-J8PBY1YVS7'   # Google Analytics 4 measurement ID (방문 통계)
 INDEXNOW_KEY ='2f452286a2a2029189ac09582bdfdcaa'   # served at /<key>.txt (Bing, Naver, Yandex … via IndexNow)
@@ -1210,7 +1214,8 @@ for p in POSTS:
     build_page('ColumnPost.dc.html', out=p['file'],
                transform=lambda b, p=p: columns.fill(b, columns.regions(p, POSTS, lambda h: h, POST_LINK, CAT_LINK)),
                seo=(f"{p.get('seo_title') or p['title']} | 갈창림 한의원", p['description']))
-json.dump(columns.search_index(POSTS), open(f'{OUT}/column-search.json', 'w', encoding='utf-8'),
+json.dump(columns.search_index([dict(p, body_md=drop_expired(p['body_md'])) for p in POSTS]),   # 날짜 지난 문장은 검색 색인에서도 뺌
+ open(f'{OUT}/column-search.json', 'w', encoding='utf-8'),
           ensure_ascii=False, separators=(',', ':'))
 
 # rss.xml — 원장 칼럼 (newest first), for Naver Search Advisor

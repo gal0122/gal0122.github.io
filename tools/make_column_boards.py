@@ -5,6 +5,7 @@ Run again after editing posts to refresh the canvas samples. The site build does
 import re, sys, json, os
 S = os.environ.get('GAL_S') or os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, S)
+import apply_pending; apply_pending.apply(S)   # 날짜가 된 예약 변경(galch/pending/) 먼저 적용
 import columns
 
 P = S + '/galch/project/'

@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>자주 묻는 질문</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+@font-face{font-family:'Pretendard';src:url('/_blob/8c366efa542f5b0811a2487191ba3cc9') format('woff2');font-weight:45 920;font-style:normal;font-display:swap}
+body{margin:0;-webkit-text-size-adjust:100%}
+a{color:#24302a}a:hover{color:#2f5241}
+h1,h2,h3{letter-spacing:-0.02em;word-break:keep-all}
+p,li,dd,td,figcaption{word-break:keep-all}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #2f5241;outline-offset:2px}
+.gnb>a:hover,.gnb-item:hover>a{color:#2f5241}
+.gnb-sub{display:none}
+.gnb-item:hover .gnb-sub,.gnb-item:focus-within .gnb-sub{display:flex}
+.gnb-sub a:hover{background:#f1ede3}
+.gnb-sub2{display:none}
+.gnb-sub-item:hover>.gnb-sub2,.gnb-sub-item:focus-within>.gnb-sub2{display:flex}
+.gnb-sub-item:hover>a{background:#f1ede3}
+.gnb-sub,.gnb-sub2{border-radius:14px;box-shadow:0 14px 34px rgba(36,48,42,.12)}
+.hd-call:hover{background:#2f5241;color:#ffffff}
+.m-menu{display:none}
+.m-menu summary{list-style:none;cursor:pointer}
+.m-menu summary::-webkit-details-marker{display:none}
+.m-menu[open] .ic-open,.m-menu:not([open]) .ic-close{display:none}
+.qn a:hover{background:#f1ede3}
+.qn .qn-call:hover{background:#24402f}
+.qn-tg{display:flex;align-items:center;justify-content:center;gap:3px;width:100%;height:34px;padding:0;border:0;background:#ffffff;color:#5d655f;font:inherit;font-size:11px;font-weight:600;line-height:1;cursor:pointer}
+@media (hover:hover){.qn-tg:hover{background:#f1ede3}}
+.qn-tg:focus-visible{outline:2px solid #2f5241;outline-offset:-2px}
+.qn-tg .ic-chat{display:none}
+.qn-min a{display:none!important}
+.qn-min .qn-tg{height:62px;flex-direction:column;gap:5px;color:#2f5241}
+.qn-min .qn-tg .ic-chat{display:block}
+.qn-min .qn-tg .qn-chev{display:none}
+footer a:hover{color:#d7c9a7}
+.svc{transition:transform .2s ease,box-shadow .2s ease}
+.svc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(36,48,42,.10)}
+.btn-fill:hover{background:#24402f;color:#ffffff}
+.btn-line:hover{background:#f1ede3}
+main [style*="border: 1px solid #e2dccd"]:not(tr):not(th):not(td):not(table):not(span){border-radius:18px;background-color:#ffffff}
+main [style*="min-height: 48px; padding: 0 24px"],main [style*="min-height: 44px; padding: 0 18px"],main li[style*="padding: 8px 16px"],main li[style*="padding: 8px 12px"]{border-radius:999px}
+main button[style*="width: 48px; height: 48px"]{border-radius:50%}
+main figure img,main img[style*="width: 100%"]{border-radius:16px}
+main>section[style*="background: #f1ede3"]{border-top-color:transparent!important;border-bottom-color:transparent!important}
+main>section[style*="border-top: 1px solid #e2dccd"]{border-top-color:transparent!important}
+.eq-track{scrollbar-width:thin;scrollbar-color:#c9c0a8 transparent}
+.eq-track::-webkit-scrollbar{height:6px}
+.eq-track::-webkit-scrollbar-thumb{background:#c9c0a8;border-radius:3px}
+@media (max-width:960px){.gnb{display:none!important}.m-menu{display:block}.hd-in{gap:10px!important}.hd-call{margin-left:auto;width:44px;padding:0!important;justify-content:center}.hd-call-txt{display:none}}
+@media (max-width:640px){
+h1{font-size:30px!important;line-height:1.35!important}
+h2{font-size:24px!important;line-height:1.4!important}
+h3{font-size:19px!important}
+.hd-logo{height:36px!important}
+[style*="max-width: 1240px"]{padding-left:16px!important;padding-right:16px!important}
+[style*="padding: 88px 24px"],[style*="padding: 96px 24px"],[style*="padding: 104px 24px"],[style*="padding: 80px 24px"],[style*="padding: 72px 24px"],[style*="padding: 64px 24px"]{padding-top:52px!important;padding-bottom:52px!important}
+[style*="padding: 56px 24px 0"]{padding-top:32px!important}
+[style*="minmax(3"],[style*="minmax(4"]{grid-template-columns:minmax(0,1fr)!important}
+.eq-track>*{max-width:84vw}
+.stack-m{flex-direction:column!important;align-items:stretch!important}
+.full-m{flex:0 0 auto!important;width:100%!important;max-width:100%!important}
+.hero-art{height:260px!important}
+.br-d{display:none}
+.map-box{min-height:240px!important}
+.qn-blog{display:none!important}
+.qn{top:auto!important;bottom:0!important;left:0!important;right:0!important;transform:none!important;flex-direction:row!important;width:auto!important;border-radius:0!important}
+.qn a{flex:1 1 0!important;height:58px!important;flex-direction:row!important;gap:6px!important;font-size:14px!important;border-bottom:0!important}
+.qn-tg{flex:0 0 44px;width:44px;height:58px}
+.qn-tg .qn-chev{transform:rotate(90deg)}
+.qn:not(.qn-min) .qn-tg-txt{display:none}
+.qn.qn-min{left:auto!important;width:auto!important;border-radius:14px 0 0 0!important;box-shadow:0 -4px 18px rgba(36,48,42,.18)!important}
+.qn.qn-min .qn-tg{flex:0 0 64px;width:64px;height:54px}
+footer{padding-bottom:58px}
+.cal td{height:64px!important;padding:4px!important;font-size:12px}
+}
+.cal td{vertical-align:top;height:92px;padding:8px;border:1px solid #e2dccd;box-sizing:border-box}
+.cal td.is-today{background:#2f5241!important;box-shadow:inset 0 0 0 3px #d7c9a7}
+.cal td.is-today,.cal td.is-today *{color:#ffffff!important}
+.cal td.is-today .today-tag{display:block;width:fit-content;margin:2px 0 0;padding:0 7px;border-radius:999px;background:#d7c9a7;color:#24302a!important;font-size:11px;font-weight:700;line-height:18px}
+.faq summary{list-style:none;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq details[open] .faq-icon{transform:rotate(45deg)}
+@media (min-width:961px) and (max-width:1180px){.hd-call-txt{display:none}.hd-call{width:44px;padding:0!important;justify-content:center}.gnb{gap:22px!important}}
+@media (min-width:961px) and (max-width:1060px){.hd-in{gap:24px!important}.gnb{gap:16px!important;font-size:15px!important}}
+.ptabs a:hover{color:#2f5241;border-bottom-color:#d7c9a7!important}
+</style>
+</helmet>
+<div style="font-family: 'Pretendard', 'Pretendard Variable', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; color: #24302a; background: #faf7f0; line-height: 1.6; min-height: 100vh">
+
+<header class="site-hd" style="position: sticky; top: 0; z-index: 30; background: #faf7f0; border-bottom: 1px solid #e2dccd">
+<div class="hd-in" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 40px">
+<a href="Main.dc.html" aria-label="갈창림 한의원 홈" style="flex: 0 0 auto; display: inline-flex; align-items: center; text-decoration: none"><img class="hd-logo" src="/_blob/aa7a2a00288ecf879a5acf4665e97aa0" alt="갈창림 한의원" style="display: block; height: 44px; width: auto"></a>
+<nav class="gnb" aria-label="메인 메뉴" style="flex: 1 1 auto; display: flex; align-items: center; gap: 30px; font-size: 16px; font-weight: 600; white-space: nowrap">
+<div class="gnb-item" style="position: relative">
+<a href="About.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">병원소개</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<a href="About.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">갈창림 한의원 소개</a>
+<a href="Doctors.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">의료진 소개</a>
+<a href="Equipment.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">보유장비</a>
+<a href="Schedule.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">진료시간 및 오시는길</a>
+</div>
+</div>
+<div class="gnb-item" style="position: relative">
+<a href="Skin.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">피부미용</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<div class="gnb-sub-item" style="position: relative">
+<a href="Skin.dc.html#lifting" aria-haspopup="true" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 20px; text-decoration: none; white-space: nowrap">리프팅<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></a>
+<div class="gnb-sub2" style="position: absolute; top: -9px; left: 100%; z-index: 21; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd">
+<a href="DesignLifting.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">디자인리프팅</a>
+<a href="ThreadLifting.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">맞춤형실리프팅</a>
+</div>
+</div>
+<div class="gnb-sub-item" style="position: relative">
+<a href="Skin.dc.html#booster" aria-haspopup="true" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 20px; text-decoration: none; white-space: nowrap">스킨부스터<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></a>
+<div class="gnb-sub2" style="position: absolute; top: -9px; left: 100%; z-index: 21; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd">
+<a href="BoosterPDRN.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">PDRN·엑소좀</a>
+<a href="BoosterPLLA.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">PLLA</a>
+<a href="BoosterKeratin.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">케라틴</a>
+<a href="BoosterAltcore.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">알트코어</a>
+<a href="BoosterECM.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">ECM</a>
+</div>
+</div>
+<a href="HairRemoval.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">제모</a>
+<div class="gnb-sub-item" style="position: relative">
+<a href="Skin.dc.html#pigment" aria-haspopup="true" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 20px; text-decoration: none; white-space: nowrap">색소<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></a>
+<div class="gnb-sub2" style="position: absolute; top: -9px; left: 100%; z-index: 21; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd">
+<a href="Pigment.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">기미·흑자·잡티·색소</a>
+<a href="Mole.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">점·쥐젖·편평사마귀</a>
+</div>
+</div>
+<div class="gnb-sub-item" style="position: relative">
+<a href="Skin.dc.html#acne" aria-haspopup="true" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 10px 20px; text-decoration: none; white-space: nowrap">여드름<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></a>
+<div class="gnb-sub2" style="position: absolute; top: -9px; left: 100%; z-index: 21; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd">
+<a href="Acne.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">여드름</a>
+<a href="AcneRed.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">여드름 붉은자국</a>
+<a href="AcneScar.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">여드름 흉터</a>
+</div>
+</div>
+<a href="Pore.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">모공</a>
+<a href="Peeling.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">피지·각질</a>
+<a href="Shockwave.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">눈밑지방·흉터 충격파</a>
+</div>
+</div>
+<div class="gnb-item" style="position: relative">
+<a href="Traffic.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">교통사고</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<a href="Traffic.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">교통사고 후유증</a>
+<a href="TrafficProcess.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">치료 과정</a>
+<a href="TrafficTreat.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">치료 방법</a>
+</div>
+</div>
+<div class="gnb-item" style="position: relative">
+<a href="PainSpine.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">통증</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<a href="PainSpine.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">척추 질환</a>
+<a href="PainJoint.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">관절 질환</a>
+</div>
+</div>
+<div class="gnb-item" style="position: relative">
+<a href="InternalDigestive.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">내과 질환</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<a href="InternalDigestive.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">소화기 질환</a>
+<a href="InternalNeuro.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">두통·신경 질환</a>
+<a href="InternalSleep.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">불면·스트레스</a>
+<a href="InternalRhinitis.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">비염·수족냉증</a>
+</div>
+</div>
+<a href="Diet.dc.html" style="text-decoration: none; padding: 10px 0">다이어트</a>
+<div class="gnb-item" style="position: relative">
+<a href="Growth.dc.html" aria-haspopup="true" style="display: block; text-decoration: none; padding: 10px 0">소아·여성</a>
+<div class="gnb-sub" style="position: absolute; top: 100%; left: -20px; z-index: 20; flex-direction: column; min-width: 200px; padding: 8px 0; background: #ffffff; border: 1px solid #e2dccd; font-size: 15px; font-weight: 400">
+<a href="Growth.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">소아 성장</a>
+<a href="Women.dc.html" style="display: block; padding: 10px 20px; text-decoration: none; white-space: nowrap">여성 질환</a>
+</div>
+</div>
+<a href="Column.dc.html" style="text-decoration: none; padding: 10px 0">원장 칼럼</a>
+<a href="Price.dc.html" style="text-decoration: none; padding: 10px 0">가격표</a>
+<a href="Faq.dc.html" aria-current="page" style="text-decoration: none; padding: 10px 0; color: #2f5241">FAQ</a>
+</nav>
+<a class="hd-call" href="tel:053-851-0122" aria-label="전화 053-851-0122" style="flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 18px; box-sizing: border-box; border-radius: 999px; border: 1px solid #2f5241; color: #2f5241; font-size: 15px; font-weight: 700; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg><span class="hd-call-txt">053-851-0122</span></a>
+<details class="m-menu">
+<summary aria-label="전체 메뉴" style="width: 44px; height: 44px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: #2f5241; color: #ffffff"><svg class="ic-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg><svg class="ic-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></summary>
+<nav aria-label="전체 메뉴" style="position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100vh - 72px); overflow-y: auto; padding: 4px 20px 28px; background: #faf7f0; border-bottom: 1px solid #e2dccd; box-shadow: 0 20px 30px rgba(36,48,42,0.10)">
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">병원소개</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="About.dc.html" style="padding: 8px 0; text-decoration: none">갈창림 한의원 소개</a>
+<a href="Doctors.dc.html" style="padding: 8px 0; text-decoration: none">의료진 소개</a>
+<a href="Equipment.dc.html" style="padding: 8px 0; text-decoration: none">보유장비</a>
+<a href="Schedule.dc.html" style="padding: 8px 0; text-decoration: none">진료시간 및 오시는길</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">피부미용</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Skin.dc.html" style="padding: 8px 0; text-decoration: none">피부미용 한눈에 보기</a>
+<a href="DesignLifting.dc.html" style="padding: 8px 0; text-decoration: none">디자인리프팅</a>
+<a href="ThreadLifting.dc.html" style="padding: 8px 0; text-decoration: none">맞춤형실리프팅</a>
+<a href="BoosterPDRN.dc.html" style="padding: 8px 0; text-decoration: none">PDRN·엑소좀</a>
+<a href="BoosterPLLA.dc.html" style="padding: 8px 0; text-decoration: none">PLLA</a>
+<a href="BoosterKeratin.dc.html" style="padding: 8px 0; text-decoration: none">케라틴</a>
+<a href="BoosterAltcore.dc.html" style="padding: 8px 0; text-decoration: none">알트코어</a>
+<a href="BoosterECM.dc.html" style="padding: 8px 0; text-decoration: none">ECM</a>
+<a href="HairRemoval.dc.html" style="padding: 8px 0; text-decoration: none">제모</a>
+<a href="Pigment.dc.html" style="padding: 8px 0; text-decoration: none">기미·흑자·잡티·색소</a>
+<a href="Mole.dc.html" style="padding: 8px 0; text-decoration: none">점·쥐젖·편평사마귀</a>
+<a href="Acne.dc.html" style="padding: 8px 0; text-decoration: none">여드름</a>
+<a href="AcneRed.dc.html" style="padding: 8px 0; text-decoration: none">여드름 붉은자국</a>
+<a href="AcneScar.dc.html" style="padding: 8px 0; text-decoration: none">여드름 흉터</a>
+<a href="Pore.dc.html" style="padding: 8px 0; text-decoration: none">모공</a>
+<a href="Peeling.dc.html" style="padding: 8px 0; text-decoration: none">피지·각질</a>
+<a href="Shockwave.dc.html" style="padding: 8px 0; text-decoration: none">눈밑지방·흉터 충격파</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">교통사고 · 통증</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Traffic.dc.html" style="padding: 8px 0; text-decoration: none">교통사고 후유증</a>
+<a href="TrafficProcess.dc.html" style="padding: 8px 0; text-decoration: none">교통사고 치료 과정</a>
+<a href="TrafficTreat.dc.html" style="padding: 8px 0; text-decoration: none">교통사고 치료 방법</a>
+<a href="PainSpine.dc.html" style="padding: 8px 0; text-decoration: none">척추 질환</a>
+<a href="PainJoint.dc.html" style="padding: 8px 0; text-decoration: none">관절 질환</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">내과 질환</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="InternalDigestive.dc.html" style="padding: 8px 0; text-decoration: none">소화기 질환</a>
+<a href="InternalNeuro.dc.html" style="padding: 8px 0; text-decoration: none">두통·신경 질환</a>
+<a href="InternalSleep.dc.html" style="padding: 8px 0; text-decoration: none">불면·스트레스</a>
+<a href="InternalRhinitis.dc.html" style="padding: 8px 0; text-decoration: none">비염·수족냉증</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">다이어트 · 소아·여성</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Diet.dc.html" style="padding: 8px 0; text-decoration: none">다이어트</a>
+<a href="Growth.dc.html" style="padding: 8px 0; text-decoration: none">소아 성장</a>
+<a href="Women.dc.html" style="padding: 8px 0; text-decoration: none">여성 질환</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">원장 칼럼</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Column.dc.html" style="padding: 8px 0; text-decoration: none">전체 칼럼</a>
+<a href="Column.dc.html#skin" style="padding: 8px 0; text-decoration: none">피부미용</a>
+<a href="Column.dc.html#traffic" style="padding: 8px 0; text-decoration: none">교통사고</a>
+<a href="Column.dc.html#pain" style="padding: 8px 0; text-decoration: none">근골격계 통증</a>
+<a href="Column.dc.html#internal" style="padding: 8px 0; text-decoration: none">내과 질환</a>
+<a href="Column.dc.html#diet" style="padding: 8px 0; text-decoration: none">다이어트</a>
+<a href="Column.dc.html#kids-women" style="padding: 8px 0; text-decoration: none">소아·여성</a>
+</div>
+</div>
+<div style="padding: 14px 0">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">가격표</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Price.dc.html" style="padding: 8px 0; text-decoration: none">전체 가격표</a>
+<a href="Price.dc.html#price-lifting" style="padding: 8px 0; text-decoration: none">리프팅</a>
+<a href="Price.dc.html#price-pigment" style="padding: 8px 0; text-decoration: none">색소·토닝</a>
+<a href="Price.dc.html#price-acne" style="padding: 8px 0; text-decoration: none">여드름·흉터·모공</a>
+<a href="Price.dc.html#price-booster" style="padding: 8px 0; text-decoration: none">스킨부스터</a>
+<a href="Price.dc.html#price-package" style="padding: 8px 0; text-decoration: none">패키지</a>
+<a href="Price.dc.html#price-hair" style="padding: 8px 0; text-decoration: none">제모</a>
+</div>
+</div>
+<div style="padding: 14px 0; border-top: 1px solid #ebe6da">
+<p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #7a6b42">FAQ</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; font-size: 15px">
+<a href="Faq.dc.html" aria-current="page" style="padding: 8px 0; text-decoration: none; color: #2f5241; font-weight: 700">자주 묻는 질문</a>
+</div>
+</div>
+</nav>
+</details>
+</div>
+</header>
+
+<main>
+
+<section style="background: #f1ede3; border-bottom: 1px solid #e2dccd">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 0; display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; color: #5d655f">홈 &gt; 자주 묻는 질문</p>
+<h1 style="margin: 0; font-size: 40px; line-height: 1.3">자주 묻는 질문</h1>
+<p style="margin: 0; font-size: 17px; color: #4d554f">진료시간과 예약, 레이저제모·색소·점빼기·여드름·리프팅 같은 피부미용, 교통사고·통증, 다이어트·소아·여성 진료에 대해 자주 받는 질문을 모았습니다. 질문을 누르면 답이 열립니다.</p>
+<nav class="ptabs eq-track" aria-label="자주 묻는 질문 분류" style="display: flex; gap: 0 28px; margin-top: 16px; font-size: 15px; overflow-x: auto; white-space: nowrap">
+<a href="#faq-info" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">진료 안내</a>
+<a href="#faq-skin" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">피부 공통</a>
+<a href="#faq-hair" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">제모</a>
+<a href="#faq-pigment" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">색소 · 점</a>
+<a href="#faq-acne" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">여드름 · 모공</a>
+<a href="#faq-lifting" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">리프팅 · 눈밑지방</a>
+<a href="#faq-traffic" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">교통사고 · 통증</a>
+<a href="#faq-etc" style="padding: 14px 0; border-bottom: 3px solid transparent; color: #5d655f; text-decoration: none">다이어트 · 소아 · 여성</a>
+</nav>
+</div>
+</section>
+
+<section id="faq-info" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">INFO</p>
+<h2 style="margin: 0; font-size: 28px">진료 안내</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 토·일요일에도 진료하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 토·일요일 모두 오전 8시 30분부터 오후 2시까지 점심시간 없이 진료합니다. 평일은 오전 8시 30분부터 오후 6시 30분까지이며, 점심시간은 오후 1시부터 2시까지입니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Schedule.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">진료시간 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 월요일에도 피부 시술을 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">월요일은 여성 원장이 진료하며 피부미용 시술은 하지 않습니다. 레이저제모, 토닝, 리프팅 같은 피부 시술은 대표원장이 진료하는 화~일요일(토·일 포함)에 받으실 수 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Schedule.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">진료시간 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 공휴일에도 진료하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">공휴일은 휴진합니다. <span data-hide-after="2027-01-16">2027년 1월 1일(금) 신정은 휴진하고, 1월 16일(토)은 미용 세미나 참석으로 낮 12시까지만 진료합니다. </span>학회 등으로 따로 쉬는 날은 진료시간 페이지의 이달의 진료 일정과 홈페이지 공지에서 확인하실 수 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Schedule.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">이달의 진료 일정 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 예약은 어떻게 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네이버 예약에서 원하는 날짜와 시간을 바로 예약하실 수 있습니다. 네이버 톡톡 상담이나 전화(053-851-0122)로도 예약하실 수 있으며, 톡톡 상담은 진료시간 중 최대한 빠르게 답해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="https://m.booking.naver.com/booking/16/bizes/1769133" target="_blank" rel="noopener" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">네이버 예약 바로 가기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 한의원은 어디에 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">경상북도 경산시 하양읍 동서2길 43, 3층에 있습니다. 하양역에서 걸어서 약 10~15분 거리이며, 하양·진량·와촌·압량 등 경산 지역과 영천 금호, 대구 동구(안심·반야월)에서도 찾아오십니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Schedule.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">오시는 길 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 주차와 대중교통은 어떻게 되나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">건물 주차장과 이면도로에 주차하실 수 있습니다. 하양역(대구도시철도 1호선·대구선)에서 걸어서 약 10~15분이며, 버스는 하양한전 정류장에서 내리시면 됩니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Schedule.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">오시는 길 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 어떤 진료를 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">피부미용(레이저제모·리프팅·색소·점빼기·여드름·여드름 흉터·모공·피지·각질·눈밑지방·스킨부스터), 교통사고 후유증, 척추·관절 통증, 내과 질환, 다이어트, 소아 성장, 여성 질환을 진료합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="About.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">병원 소개 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 시술 비용은 어디서 볼 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">피부미용 시술과 제모 비용은 가격표에 모두 공개되어 있으며, 표시된 금액은 부가세 포함입니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Price.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">가격표 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-skin" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">SKIN</p>
+<h2 style="margin: 0; font-size: 28px">피부미용 공통</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 한의원에서도 레이저제모·리프팅 시술을 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 갈창림 한의원은 악센토N(레이저제모·색소), 큐마스터플러스(색소·토닝), 유펄스(점·쥐젖·편평사마귀), 볼뉴머·리니어펌(리프팅), 실펌X 등의 장비를 보유하고 있으며, 화~일요일에 대표원장이 직접 시술합니다. 대표원장은 대한통합레이저의학회 교육위원으로 한의사 대상 레이저 교육 강의를 하고 있습니다. 시술 전 야누스프로 피부 분석과 진찰로 피부 상태를 확인한 뒤 시술 방법을 안내해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Equipment.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">보유장비 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 시술 전에 피부 분석을 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 야누스프로 피부 분석과 진찰로 피부 상태를 먼저 확인한 뒤 맞는 시술을 상담해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Skin.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">피부미용 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-hair" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">HAIR REMOVAL</p>
+<h2 style="margin: 0; font-size: 28px">레이저제모</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 레이저제모 비용은 얼마인가요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">1회 기준 여성 인중·겨드랑이 11,000원, 남성 겨드랑이 22,000원, 남성 얼굴+목(수염) 88,000원입니다. 6회권은 각각 55,000원, 88,000원, 352,000원이고, 12회권은 88,000원, 154,000원, 616,000원입니다(부가세 포함). 다른 부위의 금액은 가격표에서 확인하실 수 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Price.dc.html#price-hair" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">제모 부위별 가격표 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 6회권과 12회권은 어떻게 고르나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">필요한 횟수에 따라 다릅니다. 4주 간격 6회가 한 사이클이라 팔다리나 겨드랑이처럼 6회 안팎으로 마무리될 가능성이 높은 부위는 6회권으로 시작하는 경우가 많고, 남성 수염처럼 12회 안팎이 예상되는 부위는 12회권이 1회당 비용이 낮습니다. 필요한 횟수에는 개인차가 있어 진찰 때 털 상태를 보고 안내해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="column-laser-hair-removal-cost.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">제모 비용 계산 예시 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 레이저제모는 몇 번 받아야 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">레이저는 자라고 있는 털에만 작용해 한 번에 끝나지 않습니다. 4주 간격 6회, 약 6개월을 1사이클로 안내하며, 가늘고 숱이 적은 털은 1사이클로도 변화를 느끼시는 경우가 있고 굵고 진한 털은 2~4사이클이 필요한 경우가 많습니다. 색이 아주 옅은 솜털이나 흰 털은 효과가 제한적일 수 있으며, 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="column-laser-hair-removal-sessions.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">제모 횟수 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 남자 수염 레이저제모는 몇 번 받나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">755nm·1064nm 두 파장의 악센토N으로 시술하며, 평균 12회(4주 간격 6회씩 두 사이클) 정도 받습니다. 수염의 양이 많거나 굵으면 18~24회까지 진행하기도 하며, 털의 굵기와 양에 따라 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="HairRemoval.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">레이저제모 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 레이저제모는 아픈가요? 마취를 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">대부분 마취 없이 받으십니다. 조사 전후로 냉각 가스를 뿌려 피부 표면을 보호하며, 부위와 개인에 따라 느끼는 정도가 달라 통증이 걱정되시면 마취 크림을 바른 뒤 시술합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="HairRemoval.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">레이저제모 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 제모 기간에 면도나 왁싱을 해도 되나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">시술 직후 3일은 면도를 쉬어 주시고, 그 뒤로는 면도로 정리하셔도 괜찮습니다. 다만 털을 뽑거나 왁싱하면 레이저가 작용해야 할 모낭까지 함께 빠지므로 시술 기간에는 피해 주세요.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="HairRemoval.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">제모 전후 주의사항 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-pigment" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">PIGMENT · MOLE</p>
+<h2 style="margin: 0; font-size: 28px">색소 · 토닝 · 점</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 기미는 한 번에 없어지나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">기미는 자극에 예민해 낮은 세기로 여러 번 나누어 관리하며, 토닝으로 옅게 하려면 2주 간격으로 최소 10~20회를 안내해 드립니다. 토닝만으로는 한계가 있어 피부 상태에 따라 고주파와 스킨부스터를 함께 진행하는 것을 권하며, 다시 생길 수 있어 시술 후에도 자외선 차단이 중요합니다. 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Pigment.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">기미·색소 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 레이저토닝 가격과 횟수는 어떻게 되나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">토닝은 1회 88,000원, 10회 550,000원이며(부가세 포함), 트리플토닝과 제네시스토닝이 포함되어 있습니다. 횟수는 색소 종류에 따라 달라, 주근깨나 흑자는 비교적 적은 횟수로 변화를 보는 경우가 많고 기미는 2주 간격으로 최소 10~20회를 안내해 드립니다. 야누스프로 촬영과 진찰 후 계획을 세우며, 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="column-laser-toning-price.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">토닝 가격과 횟수 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. GD토닝은 일반 토닝과 무엇이 다른가요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">골드 입자와 다이아몬드 결정 성분이 담긴 앰플을 먼저 바른 뒤 큐마스터플러스로 토닝합니다. 토닝과 각질 정리를 한 번에 받는 방식으로, 피부결이 거칠고 피부톤이 칙칙한 분께 권하며 보통 2~4주 간격으로 진행합니다. 비용은 1회 165,000원입니다(부가세 포함).</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Peeling.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">GD토닝 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 점빼기는 어떤 방법으로 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">색이 짙고 평평한 점은 피부를 깎지 않는 아이스 점빼기로, 튀어나오거나 깊은 점과 쥐젖·편평사마귀는 유펄스로 제거합니다. 유펄스는 최대 출력 100W의 울트라펄스 CO2 레이저로, 짧은 순간에 에너지를 전달해 주변 피부의 열 손상을 줄입니다. 비용은 2mm 이하 1개 5,000원이며, 2mm 이상은 상담 후 결정됩니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Mole.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">점빼기 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 편평사마귀(편사)나 쥐젖이 여러 개인데 한 번에 제거할 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네, 개수가 많아도 보이는 병변은 한 번에 꼼꼼히 제거합니다. 다만 편평사마귀는 바이러스로 생기는 병변이라 새로 생기거나 번질 수 있어 경과를 함께 확인하며, 시술 부위를 긁거나 면도로 자극하지 않는 것이 좋습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Mole.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">쥐젖·편평사마귀 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 점 뺀 자리에 갈색 자국이 남나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">회복 과정에서 갈색 자국(염증 후 색소침착)이 생길 수 있으며, 대개 수개월에 걸쳐 옅어집니다. 딱지와 재생 테이프를 억지로 떼지 않고 자외선 차단제를 꼼꼼히 바르는 것이 가장 중요하며, 피부 유형과 병변 깊이에 따라 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="column-mole-removal-pigmentation.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">점빼기 후 관리 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-acne" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">ACNE · SCAR · PORE</p>
+<h2 style="margin: 0; font-size: 28px">여드름 · 흉터 · 모공</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 여드름 치료는 어떻게 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">여드름의 종류와 피지 상태에 따라 압출, 필링, ALA-PDT, 골드PTT, PDRN을 조합합니다. 붉게 곪는 염증성 여드름이 많으면 ALA-PDT를, 피지가 많고 여드름이 반복되면 골드PTT를 먼저 고려하며, 보통 1주 간격으로 여러 번 받으면서 경과를 확인합니다. 여드름은 다시 생길 수 있어 세안과 생활 관리 방법도 함께 안내해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Acne.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">여드름 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 여드름 흉터는 어떻게 치료하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">흉터의 모양에 따라 방법이 다릅니다. 크고 경계가 뚜렷한 흉터는 서브시전(새살침), 좁고 깊은 흉터는 CO2 핀홀, 탄력이 떨어진 피부는 실펌X, 꺼진 부위는 스킨부스터를 쓰고, 작고 촘촘한 흉터와 모공은 레이저 유도 충격파를 고려합니다. 진찰 후 흉터에 맞게 함께 계획합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="AcneScar.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">여드름 흉터 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 넓어진 모공은 어떻게 관리하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">모공은 피지가 많아 넓어진 경우, 탄력이 줄어 늘어진 경우, 여드름 뒤 패인 경우에 따라 방법이 다릅니다. 야누스프로로 모공과 피부결을 확인한 뒤 니들RF(실펌X), 제네시스토닝, 스킨부스터, 필링 가운데 모공에 맞는 시술을 계획합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Pore.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">모공 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 블랙헤드와 피지가 많은데 어떤 관리를 받나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">야누스프로로 피지량과 각질, 피부결을 확인한 뒤 AHA+BHA 필링, 밀크필, 레티놀필, GD토닝 가운데 피부에 맞는 시술을 고릅니다. 보통 2~4주 간격으로 받으시며, 블랙헤드는 손으로 짜면 모공이 오히려 넓어질 수 있어 피하시는 것이 좋습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Peeling.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">피지·각질 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-lifting" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">LIFTING · EYE · BOOSTER</p>
+<h2 style="margin: 0; font-size: 28px">리프팅 · 눈밑지방 · 스킨부스터</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 리프팅은 어떤 장비로 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">초음파(리니어펌)와 고주파(볼뉴머)를 얼굴 지방량과 피부 두께에 맞춰 부위별로 나눠 시술하는 디자인리프팅을 합니다. 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="DesignLifting.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">리프팅 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 실리프팅도 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 처짐 정도에 맞춰 실의 종류와 위치를 정하는 맞춤형 실리프팅을 합니다. 피부 탄력 저하는 초음파·고주파 리프팅으로, 뚜렷한 조직 처짐은 실리프팅으로 나누어 관리하는 경우가 많으며, 유지 기간에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="ThreadLifting.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">실리프팅 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 눈밑지방, 수술 없이 관리할 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">DA채움 패치에 1064nm 큐스위치 레이저를 조사해 만든 레이저 유도 충격파로, 절개 없이 지방을 받치는 조직을 자극해 볼록한 경계를 완만하게 관리합니다. 지방을 빼거나 옮기는 시술은 아니어서 지방 돌출이 심하면 한계가 있으며, 2주 간격 3회를 기본으로 합니다. 비용은 패치 2장 기준 1회 330,000원, 3회 880,000원이며(부가세 포함), 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Shockwave.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">눈밑지방·흉터 충격파 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 스킨부스터는 어떤 종류가 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">피부 속에 필요한 성분을 직접 채워 넣는 시술로, PDRN·엑소좀(라디쥬), PLLA, 케라틴, 알트코어, ECM 다섯 가지가 있습니다. 야누스프로 분석으로 수분, 탄력, 피부결 상태를 확인한 뒤 피부에 맞는 성분을 고릅니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Skin.dc.html#booster" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">스킨부스터 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-traffic" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">TRAFFIC · PAIN</p>
+<h2 style="margin: 0; font-size: 28px">교통사고 · 통증</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 교통사고 치료에 본인부담금이 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">자동차보험으로 접수하면 진료비는 보험사가 지급하므로 본인부담금은 발생하지 않습니다. 보험사 접수번호만 있으면 진료받을 수 있습니다. 접수한 보험 종류와 보장 범위는 담당 보험사에 확인해 주세요.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Traffic.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">교통사고 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 교통사고 진료를 받으러 갈 때 무엇을 챙겨야 하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">보험사에 사고를 접수하고 받은 접수번호와 신분증을 챙겨 오시면 바로 접수할 수 있습니다. 보험사에 한의원 진료를 받겠다고 미리 알려 두시면 더 편합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="TrafficProcess.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">교통사고 치료 과정 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 사고 후 며칠이 지나서 아프기 시작했는데 치료받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 사고 직후에는 긴장 때문에 통증을 잘 느끼지 못하다가 며칠 뒤 나타나는 경우가 많습니다. 통증이 시작되었다면 미루지 말고 진료를 받아 보세요.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Traffic.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">교통사고 후유증 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 교통사고 치료도 토·일요일에 받을 수 있나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 토·일요일은 오전 8시 30분부터 오후 2시까지 점심시간 없이 진료하며, 자동차보험 진료도 똑같이 받으실 수 있습니다. 공휴일은 휴진합니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Traffic.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">교통사고 진료 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 정형외과와 같이 다녀도 되나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 같은 날 두 곳에서 진료받으셔도 되고, 같은 사고라면 같은 접수번호로 진료받을 수 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="TrafficProcess.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">교통사고 치료 과정 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 추나 치료도 건강보험이 되나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네, 추나요법은 건강보험이 적용됩니다. 적용 대상과 횟수, 본인 부담은 기준에 따라 달라지니 내원하시면 안내해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="PainSpine.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">척추 질환 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="faq-etc" style="border-top: 1px solid #e2dccd; scroll-margin-top: 80px">
+<div class="faq" style="max-width: 1240px; margin: 0 auto; padding: 56px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #7a6b42; letter-spacing: 0.04em">DIET · KIDS · WOMEN</p>
+<h2 style="margin: 0; font-size: 28px">다이어트 · 소아 · 여성</h2>
+</div>
+<div style="border-top: 1px solid #2f5241">
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 한약 다이어트는 어떻게 진행하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">진찰 후 체질에 맞춘 탕약을 처방합니다. 카카오톡으로 매일 식사 사진을 보내 주시면 원장이 직접 확인하고 답해 드립니다. 결과에는 개인차가 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Diet.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">다이어트 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 성장 치료는 언제 시작하면 좋나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">2차 성징이 나타나기 전, 초등학생 때 시작하시는 것이 좋습니다. 한의원에서는 엑스레이를 찍지 않아, 성장판 검사가 필요하면 검사할 수 있는 병원을 안내해 드립니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Growth.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">소아 성장 자세히 보기 →</a></p>
+</details>
+<details style="border-bottom: 1px solid #e2dccd">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 17px; font-weight: 500">Q. 생리통이나 갱년기 증상도 진료하나요?<span class="faq-icon" aria-hidden="true" style="flex-shrink: 0; font-size: 24px; line-height: 1">+</span></summary>
+<p style="margin: 0 0 20px; color: #4d554f">네. 생리통, 출산 후 산후풍, 갱년기 증상을 진료합니다. 산부인과 치료를 받고 계셔도 복용 중인 약을 알려 주시면 함께 관리할 수 있습니다.</p>
+<p style="margin: -8px 0 20px"><a class="faq-more" href="Women.dc.html" style="font-size: 14px; font-weight: 600; color: #2f5241; text-decoration: none">여성 질환 자세히 보기 →</a></p>
+</details>
+</div>
+</div>
+</section>
+
+<section style="border-top: 1px solid #e2dccd; background: #f1ede3">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 72px; display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
+<h2 style="margin: 0; font-size: 26px">찾는 답이 없으신가요?</h2>
+<p style="margin: 0; font-size: 16px; color: #4d554f">네이버 톡톡이나 전화로 편하게 물어봐 주세요. 톡톡 상담은 진료시간 중 최대한 빠르게 답해 드립니다.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="https://m.booking.naver.com/booking/16/bizes/1769133" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 6px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #2f5241; color: #ffffff; font-weight: 700; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg>네이버 예약</a>
+<a href="https://talk.naver.com/W4F2TI" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid #2f5241; background: #ffffff; color: #2f5241; font-weight: 700; text-decoration: none">네이버 톡톡 상담</a>
+<a href="tel:053-851-0122" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid #d7c9a7; background: #ffffff; color: #2f5241; font-weight: 700; text-decoration: none">전화 053-851-0122</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer style="background: #24302a; color: #c9cfc6">
+<div style="max-width: 1240px; margin: 0 auto; padding: 56px 24px 64px; display: flex; flex-direction: column; gap: 14px; font-size: 14px">
+<div style="display: flex; align-items: center; gap: 10px; margin-bottom: 6px"><img src="/_blob/1bca22fc9730cca11fb19f0787b8b06c" alt="" aria-hidden="true" style="display: block; height: 32px; width: auto"><strong style="font-size: 20px; color: #ffffff">갈창림 한의원</strong></div>
+<div class="eq-track" style="display: flex; gap: 0 20px; overflow-x: auto; white-space: nowrap">
+<span>상호 갈창림 한의원</span>
+<span>대표자 갈창림</span>
+<span>사업자등록번호 732-20-02200</span>
+</div>
+<div class="eq-track" style="display: flex; gap: 0 20px; overflow-x: auto; white-space: nowrap">
+<span>주소 경상북도 경산시 하양읍 동서2길 43, 3층</span>
+<span>전화 <a href="tel:053-851-0122" style="color: #c9cfc6; text-decoration: none">053-851-0122</a></span>
+<span>팩스 053-854-0122</span>
+</div>
+<div class="eq-track" style="display: flex; gap: 0 20px; overflow-x: auto; white-space: nowrap; margin-top: 4px">
+<a href="Privacy.dc.html" style="color: #ffffff; font-weight: 700; text-decoration: none">개인정보처리방침</a>
+<a href="Terms.dc.html" style="color: #ffffff; text-decoration: none">이용약관</a>
+<a href="https://blog.naver.com/gal0122" target="_blank" rel="noopener" style="color: #ffffff; text-decoration: none">블로그</a>
+<a href="https://www.instagram.com/gal__clinic/" target="_blank" rel="noopener" style="color: #ffffff; text-decoration: none">인스타그램</a>
+<a href="https://naver.me/FW6SmWrn" target="_blank" rel="noopener" data-place-link="true" style="color: #ffffff; text-decoration: none">네이버 지도</a>
+<a href="https://place.map.kakao.com/628214691" target="_blank" rel="noopener" data-place-link="true" style="color: #ffffff; text-decoration: none">카카오맵</a>
+<a href="https://maps.google.com/?cid=18044492256827464131" target="_blank" rel="noopener" data-place-link="true" style="color: #ffffff; text-decoration: none">구글 지도</a>
+</div>
+<p style="margin: 0; color: #8f978d">© 2026 갈창림 한의원. All rights reserved.</p>
+</div>
+</footer>
+
+<nav class="qn" aria-label="바로가기" style="position: fixed; right: 20px; top: 50%; transform: translateY(-50%); z-index: 40; display: flex; flex-direction: column; overflow: hidden; width: 76px; border-radius: 20px; background: #ffffff; box-shadow: 0 12px 30px rgba(36,48,42,0.16)">
+<a href="https://m.booking.naver.com/booking/16/bizes/1769133" target="_blank" rel="noopener" class="qn-book" style="height: 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-bottom: 1px solid #ebe6da; color: #2f5241; font-size: 12px; font-weight: 700; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg>예약</a>
+<a href="https://blog.naver.com/gal0122" target="_blank" rel="noopener" class="qn-blog" style="height: 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-bottom: 1px solid #ebe6da; color: #2f5241; font-size: 12px; font-weight: 600; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M13 7l4 4"></path></svg>블로그</a>
+<a href="https://talk.naver.com/W4F2TI" target="_blank" rel="noopener" style="height: 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; border-bottom: 1px solid #ebe6da; color: #2f5241; font-size: 12px; font-weight: 600; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.3A8.4 8.4 0 1 1 21 11.5z"></path></svg>톡톡상담</a>
+<a href="tel:053-851-0122" class="qn-call" style="height: 72px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; background: #2f5241; color: #ffffff; font-size: 12px; font-weight: 600; text-decoration: none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>전화</a>
+<button type="button" class="qn-tg" aria-expanded="true" aria-label="바로가기 접기"><svg class="qn-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg><svg class="ic-chat" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.2 7.5L3 21l2-5.3A8.4 8.4 0 1 1 21 11.5z"></path></svg><span class="qn-tg-txt">접기</span></button>
+</nav>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":5300}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
