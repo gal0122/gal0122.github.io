@@ -65,6 +65,8 @@ SEO = {
    '피부 장벽부터 튼튼하게 세우는 케라틴 ANK 약침. 주입 방법과 권장 주기, 가능한 부작용과 시술 후 주의사항을 안내합니다. 경산 하양 갈창림 한의원.'),
  'booster-altcore.html': ('경산·하양 알트코어 스킨부스터 | 갈창림 한의원',
    '미토콘드리아에 작용해 피부 세포 자체의 건강을 돕는 알트코어 스킨부스터. 주입 방법과 권장 주기, 가능한 부작용과 주의사항 안내 — 경산 하양 갈창림 한의원.'),
+ 'booster-lightchain.html': ('경산·하양 라이트체인 스킨부스터 | 갈창림 한의원',
+   '보툴리눔 유래 폴리펩타이드(라이트체인)를 담은 앰플을 어븀야그 레이저로 흡수시키는 라이트체인 스킨부스터. 마취 없이 받고 당일 세안·화장 가능, 4주 간격 — 경산 하양 갈창림 한의원.'),
  'booster-ecm.html': ('경산·하양 ECM 진피재생약침 | 갈창림 한의원',
    '콜라겐·엘라스틴 등 ECM 성분으로 무너진 진피의 골격을 다시 세우는 ECM 진피재생약침. 권장 주기, 가능한 부작용과 주의사항 안내 — 경산 하양 갈창림 한의원.'),
  'hair-removal.html': ('경산·하양 레이저제모 · 남자 수염제모 · 악센토N | 갈창림 한의원',
@@ -163,7 +165,7 @@ SERVICES = [
 SERVICE_LD = {u: (t, n) for t, n, u in SERVICES}
 SERVICE_LD.update({
  'booster-plla.html': ('MedicalProcedure', 'PLLA 스킨부스터'), 'booster-keratin.html': ('MedicalProcedure', '케라틴 ANK 약침'),
- 'booster-altcore.html': ('MedicalProcedure', '알트코어 스킨부스터'), 'booster-ecm.html': ('MedicalProcedure', 'ECM 진피재생약침'),
+ 'booster-altcore.html': ('MedicalProcedure', '알트코어 스킨부스터'), 'booster-lightchain.html': ('MedicalProcedure', '라이트체인 스킨부스터'), 'booster-ecm.html': ('MedicalProcedure', 'ECM 진피재생약침'),
  'acne-red.html': ('MedicalProcedure', '여드름 붉은 자국 치료'), 'traffic-treat.html': ('MedicalTherapy', '교통사고 후유증 한방 치료'),
 })
 SERVICE_LD['booster-pdrn.html'] = ('MedicalProcedure', 'PDRN·엑소좀 스킨부스터')
@@ -1260,7 +1262,7 @@ open(f'{OUT}/CNAME', 'w', encoding='utf-8').write(DOMAIN + '\n')   # GitHub Page
 # llms.txt — plain-language summary for AI assistants (https://llmstxt.org)
 GROUPS = [('병원 안내', ['about.html', 'doctors.html', 'equipment.html', 'janus-pro.html', 'accento-n.html', 'qmaster-plus.html', 'volnewmer.html', 'linearfirm.html', 'sylfirm-x.html', 'upulse.html', 'schedule.html', 'price.html', 'faq.html']),
           ('피부미용', ['skin.html', 'hair-removal.html', 'design-lifting.html', 'thread-lifting.html',
-                    'booster-pdrn.html', 'booster-plla.html', 'booster-keratin.html', 'booster-altcore.html',
+                    'booster-pdrn.html', 'booster-plla.html', 'booster-keratin.html', 'booster-altcore.html', 'booster-lightchain.html',
                     'booster-ecm.html', 'pigment.html', 'mole.html', 'acne.html', 'acne-red.html',
                     'acne-scar.html', 'pore.html', 'peeling.html', 'shockwave.html']),
           ('교통사고 · 통증', ['traffic.html', 'traffic-process.html', 'traffic-treat.html', 'pain-spine.html',

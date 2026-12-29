@@ -451,6 +451,15 @@
    "w": 1280,
    "x": 6800,
    "y": 19600
+  },
+  "BoosterLightchain.dc.html": {
+   "expand": "fill",
+   "h": 6400,
+   "is_interactive": true,
+   "title": "12-1 피부미용 · 스킨부스터 · 라이트체인",
+   "w": 1280,
+   "x": 53040,
+   "y": 0
   }
  },
  "createdOnFiles": {
@@ -485,6 +494,7 @@
   "BoosterPLLA.dc.html",
   "BoosterKeratin.dc.html",
   "BoosterAltcore.dc.html",
+  "BoosterLightchain.dc.html",
   "BoosterECM.dc.html",
   "HairRemoval.dc.html",
   "Pigment.dc.html",
