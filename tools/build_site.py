@@ -21,6 +21,7 @@ _PENDING = apply_pending.apply(S, LASTMOD)   # 날짜가 된 예약 변경(galch
 if _PENDING: print('예약 변경 적용:', ', '.join(_PENDING))
 REVIEWED = '2026-10-08'   # 시술 페이지 '최종 검토' 날짜 (작성·검토 표시와 같이 바꿀 것)
 GA_ID = 'G-J8PBY1YVS7'   # Google Analytics 4 measurement ID (방문 통계)
+STATS_JS = 'https://galclinic-stats.blowbreeze.workers.dev/t.js'   # 자체 방문 통계 (Cloudflare Worker; 개인정보처리방침 제10·11조와 같이 바꿀 것)
 INDEXNOW_KEY ='2f452286a2a2029189ac09582bdfdcaa'   # served at /<key>.txt (Bing, Naver, Yandex … via IndexNow)
 NAVER_VERIFY = ['849e986ffddc741f0bba21c98f16c7d7777531d6', '71001f44f4ad926173e972d1f742bd136d79665f']  # galclinic.co.kr, old gal0122.github.io    # content of <meta name="naver-site-verification"> from Naver Search Advisor
 GOOGLE_VERIFY = 'J8QaDGTCXl33x5qhQ0BFwqwJQ9_kGM2WzyDeolMWfLE'   # content of <meta name="google-site-verification"> from Google Search Console
@@ -962,6 +963,7 @@ document.addEventListener('click', function (e) {{
 }});
 </script>
 ''' if GA_ID else ''
+if STATS_JS: GA_HEAD += f'<script defer src="{STATS_JS}"></script>\n'
 
 # 원장 칼럼 list pages (column.html, column-<category>.html): "더 보기" paging + full-text search.
 # The search index (column-search.json) is fetched on the first search; ?q=단어 opens with results.
