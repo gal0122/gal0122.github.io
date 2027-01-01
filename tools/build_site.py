@@ -1096,18 +1096,30 @@ SEED_DATE = '2026-10-14'      # first run: the last day the whole site really ch
 
 def page_date(out, body):
     m = re.search(r'<main>(.*)</main>', body, re.S)
-    h = hashlib.sha1(re.sub(r'\s+', ' ', m.group(1) if m else body).encode('utf-8')).hexdigest()[:16]
+    main_html = m.group(1) if m else body
+    if out == 'index.html' and POPUP_HTML:
+        # the home popups live outside <main>; a new closure notice must still move the home page's date (2027-01-01)
+        main_html += POPUP_HTML
+    h = hashlib.sha1(re.sub(r'\s+', ' ', main_html).encode('utf-8')).hexdigest()[:16]
     old = PAGE_DB.get(out)
+    # columns: hash of the article's own markdown. Related links and lists change on every publish, so those alone
+    # keep the date, but an edit to the article text (e.g. new prices, 2026-12-31) moves it to today (2027-01-01).
+    mh = None
+    if out in POST_META:
+        pm = POST_META[out]
+        mh = hashlib.sha1((pm['body_md'] + repr(pm['faq'])).encode('utf-8')).hexdigest()[:16]
     if old and old['h'] == h:
         d = old['d']
     elif out in POST_META:
-        d = max(POST_META[out]['date'], POST_META[out]['reviewed'])
+        d = max(POST_META[out]['date'], POST_META[out]['reviewed'], old['d'] if old else '')   # never move back
+        if old and old.get('m') and old['m'] != mh:
+            d = max(d, old['d'], LASTMOD)
     elif not old and _db_new:
         rv = re.search(r'최종 검토 (\d{4})년 (\d{1,2})월 (\d{1,2})일', body)
         d = f'{rv.group(1)}-{int(rv.group(2)):02d}-{int(rv.group(3)):02d}' if rv else SEED_DATE
     else:
         d = LASTMOD
-    PAGE_DB[out] = {'h': h, 'd': d}
+    PAGE_DB[out] = {'h': h, 'd': d} if mh is None else {'h': h, 'd': d, 'm': mh}
     PAGE_DATE[out] = d
     return d
 
